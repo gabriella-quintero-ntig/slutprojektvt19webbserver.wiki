@@ -21,3 +21,16 @@ Små problem stötte jag på. Jag hade lite problem med att länka eftersom jag 
 ## Vad ska du göra nästa gång?
 * Kolla hur man lägger in sin databas och hur man manipulerar det i koden
 * Fortsätta med slim
+
+-------------------
+
+# 2019-04-25
+## Vad har du gjort?
+Jag har ändrat lite i min databas. Lade in password inne i user eftersom jag ville ha en password i tabellen samt testa om det fungerar. Dessutom har jag lagt in databasen inne i koden och testat "session" för att kolla hur det fungerar.
+
+## Vilka problem hade du?
+Databasen fungerar inte. Kanske beror på att jag har placerat databasen på fel rad men det vet jag faktiskt inte om det ska spela någon roll. 
+
+## Vad ska du göra nästa gång?
+* Lista ut vad felet är 
+* Fortsätta med slim
