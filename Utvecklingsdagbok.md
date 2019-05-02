@@ -34,3 +34,16 @@ Databasen fungerar inte. Kanske beror på att jag har placerat databasen på fel
 ## Vad ska du göra nästa gång?
 * Lista ut vad felet är 
 * Fortsätta med slim
+
+-------------------
+
+# 2019-05-02
+## Vad har du gjort?
+Databasen är inlagt i koden och har försökt att lägga params i koden. Har även märkt att jag behövde lägga till en "method" och en "action" inne i slim-filarna för att submit ska kunna fungera.
+
+## Vilka problem hade du?
+Det var problem med submit och databasen. Submit ville inte fungera men problemet löstes med hjälp av "method" och "action" som jag hade inte lagt till. Databasen fungerar nu. Jag märkte att jag länkade inte databasen inne i koden när jag trodde att jag gjorde det. Den mest problematiska problemet som jag stötte på var params. Jag behöver params för att allt ska kunna fungera (som t.ex inloggningen och registreringen). Jag vet inte just nu hur jag ska lösa problemet än.
+
+## Vad ska du göra nästa gång?
+* Kolla med params 
+* Inlämning på fredag
