@@ -47,3 +47,17 @@ Det var problem med submit och databasen. Submit ville inte fungera men probleme
 ## Vad ska du göra nästa gång?
 * Kolla med params 
 * Inlämning på fredag
+
+-------------------
+
+# 2019-05-09
+## Vad har du gjort?
+Jag har dokumenterat och lärt mig hur "module Model" fungerar och skapat en ruby-fil (model.rb) där jag ska dokumentera min kod som finns i app.rb. Dessutom har jag dokumenterat i app.rb. 
+
+## Vilka problem hade du?
+I min ruby-kod (app.rb) har jag inga params, vilket gör att jag kan inte skriva en fullständig dokumentation i min model.rb. Det betyder att jag kan inte dokumentera i model.rb därför att jag har nästan ingenting i app.rb. Jag har även lämnat in projektet försent, vilket gör att jag har inte fått feedback. 
+
+## Vad ska du göra nästa gång?
+* Lägg till params för att åtminstone jag ska kunna dokumentera om något
+* Vänta tills jag får feedback 
+* Dokumentera
